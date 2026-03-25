@@ -1,0 +1,14 @@
+.DS_Store
+.DerivedData/
+DerivedData/
+build/
+
+PDFOptimizer/.DerivedData/
+PDFOptimizer/build/
+
+*.xcuserstate
+*.moved-aside
+
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/

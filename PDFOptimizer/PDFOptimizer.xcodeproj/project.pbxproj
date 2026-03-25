@@ -1,0 +1,330 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* PDFOptimizerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* PDFOptimizerApp.swift */; };
+		A00000000000000000000002 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* AppCommands.swift */; };
+		A00000000000000000000003 /* CompressionPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* CompressionPreset.swift */; };
+		A00000000000000000000004 /* OptimizationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* OptimizationSettings.swift */; };
+		A00000000000000000000005 /* PDFFileItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* PDFFileItem.swift */; };
+		A00000000000000000000006 /* OptimizationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016 /* OptimizationResult.swift */; };
+		A00000000000000000000007 /* PDFOptimizerError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* PDFOptimizerError.swift */; };
+		A00000000000000000000008 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000018 /* SettingsStore.swift */; };
+		A00000000000000000000009 /* RecentFilesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000019 /* RecentFilesStore.swift */; };
+		A0000000000000000000000A /* FileDialogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001A /* FileDialogService.swift */; };
+		A0000000000000000000000B /* PDFOptimizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001B /* PDFOptimizerService.swift */; };
+		A0000000000000000000000C /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001C /* AppViewModel.swift */; };
+		A0000000000000000000000D /* PDFPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001D /* PDFPreviewView.swift */; };
+		A0000000000000000000000E /* DropZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001E /* DropZoneView.swift */; };
+		A0000000000000000000000F /* FileListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001F /* FileListView.swift */; };
+		A00000000000000000000020 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000021 /* SettingsView.swift */; };
+		A00000000000000000000022 /* PreviewPaneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000023 /* PreviewPaneView.swift */; };
+		A00000000000000000000024 /* ResultsSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000025 /* ResultsSummaryView.swift */; };
+		A00000000000000000000026 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000027 /* ContentView.swift */; };
+		A00000000000000000000028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000029 /* Assets.xcassets */; };
+		A0000000000000000000002C /* ImagePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000002D /* ImagePreviewView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000010 /* PDFOptimizer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PDFOptimizer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000011 /* PDFOptimizerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFOptimizerApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* AppCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCommands.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* CompressionPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompressionPreset.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* OptimizationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptimizationSettings.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* PDFFileItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFFileItem.swift; sourceTree = "<group>"; };
+		A00000000000000000000016 /* OptimizationResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptimizationResult.swift; sourceTree = "<group>"; };
+		A00000000000000000000017 /* PDFOptimizerError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFOptimizerError.swift; sourceTree = "<group>"; };
+		A00000000000000000000018 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000019 /* RecentFilesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentFilesStore.swift; sourceTree = "<group>"; };
+		A0000000000000000000001A /* FileDialogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileDialogService.swift; sourceTree = "<group>"; };
+		A0000000000000000000001B /* PDFOptimizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFOptimizerService.swift; sourceTree = "<group>"; };
+		A0000000000000000000001C /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		A0000000000000000000001D /* PDFPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFPreviewView.swift; sourceTree = "<group>"; };
+		A0000000000000000000001E /* DropZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropZoneView.swift; sourceTree = "<group>"; };
+		A0000000000000000000001F /* FileListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileListView.swift; sourceTree = "<group>"; };
+		A00000000000000000000021 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A00000000000000000000023 /* PreviewPaneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewPaneView.swift; sourceTree = "<group>"; };
+		A00000000000000000000025 /* ResultsSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsSummaryView.swift; sourceTree = "<group>"; };
+		A00000000000000000000027 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00000000000000000000029 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A0000000000000000000002B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A0000000000000000000002D /* ImagePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePreviewView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000031 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000032 /* PDFOptimizer */,
+				A00000000000000000000033 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000032 /* PDFOptimizer */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000034 /* App */,
+				A00000000000000000000035 /* Models */,
+				A00000000000000000000036 /* Services */,
+				A00000000000000000000037 /* ViewModels */,
+				A00000000000000000000038 /* Views */,
+				A00000000000000000000039 /* Resources */,
+			);
+			path = PDFOptimizer;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000033 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000010 /* PDFOptimizer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000034 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000011 /* PDFOptimizerApp.swift */,
+				A00000000000000000000012 /* AppCommands.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000035 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000013 /* CompressionPreset.swift */,
+				A00000000000000000000014 /* OptimizationSettings.swift */,
+				A00000000000000000000015 /* PDFFileItem.swift */,
+				A00000000000000000000016 /* OptimizationResult.swift */,
+				A00000000000000000000017 /* PDFOptimizerError.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000036 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000018 /* SettingsStore.swift */,
+				A00000000000000000000019 /* RecentFilesStore.swift */,
+				A0000000000000000000001A /* FileDialogService.swift */,
+				A0000000000000000000001B /* PDFOptimizerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000037 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000001C /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000038 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000001D /* PDFPreviewView.swift */,
+				A0000000000000000000002D /* ImagePreviewView.swift */,
+				A0000000000000000000001E /* DropZoneView.swift */,
+				A0000000000000000000001F /* FileListView.swift */,
+				A00000000000000000000021 /* SettingsView.swift */,
+				A00000000000000000000023 /* PreviewPaneView.swift */,
+				A00000000000000000000025 /* ResultsSummaryView.swift */,
+				A00000000000000000000027 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000039 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000029 /* Assets.xcassets */,
+				A0000000000000000000002B /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0000000000000000000003A /* PDFOptimizer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0000000000000000000003B /* Build configuration list for PBXNativeTarget "PDFOptimizer" */;
+			buildPhases = (
+				A0000000000000000000003C /* Sources */,
+				A00000000000000000000030 /* Frameworks */,
+				A0000000000000000000003D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PDFOptimizer;
+			productName = PDFOptimizer;
+			productReference = A00000000000000000000010 /* PDFOptimizer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0000000000000000000003E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A0000000000000000000003A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A0000000000000000000003F /* Build configuration list for PBXProject "PDFOptimizer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000031;
+			productRefGroup = A00000000000000000000033 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0000000000000000000003A /* PDFOptimizer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0000000000000000000003D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000028 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0000000000000000000003C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* PDFOptimizerApp.swift in Sources */,
+				A00000000000000000000002 /* AppCommands.swift in Sources */,
+				A00000000000000000000003 /* CompressionPreset.swift in Sources */,
+				A00000000000000000000004 /* OptimizationSettings.swift in Sources */,
+				A00000000000000000000005 /* PDFFileItem.swift in Sources */,
+				A00000000000000000000006 /* OptimizationResult.swift in Sources */,
+				A00000000000000000000007 /* PDFOptimizerError.swift in Sources */,
+				A00000000000000000000008 /* SettingsStore.swift in Sources */,
+				A00000000000000000000009 /* RecentFilesStore.swift in Sources */,
+				A0000000000000000000000A /* FileDialogService.swift in Sources */,
+				A0000000000000000000000B /* PDFOptimizerService.swift in Sources */,
+				A0000000000000000000000C /* AppViewModel.swift in Sources */,
+				A0000000000000000000000D /* PDFPreviewView.swift in Sources */,
+				A0000000000000000000002C /* ImagePreviewView.swift in Sources */,
+				A0000000000000000000000E /* DropZoneView.swift in Sources */,
+				A0000000000000000000000F /* FileListView.swift in Sources */,
+				A00000000000000000000020 /* SettingsView.swift in Sources */,
+				A00000000000000000000022 /* PreviewPaneView.swift in Sources */,
+				A00000000000000000000024 /* ResultsSummaryView.swift in Sources */,
+				A00000000000000000000026 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PDFOptimizer/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PDFOptimizer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PDFOptimizer/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PDFOptimizer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0000000000000000000003B /* Build configuration list for PBXNativeTarget "PDFOptimizer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000040 /* Debug */,
+				A00000000000000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0000000000000000000003F /* Build configuration list for PBXProject "PDFOptimizer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000040 /* Debug */,
+				A00000000000000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0000000000000000000003E /* Project object */;
+}
